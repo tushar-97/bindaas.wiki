@@ -3,9 +3,9 @@ With the release of Bindaas X.Y, we are introducing a new set of authentication/
 [Get Bindaas X.Y](https://github.com/sharmalab/bindaas/releases)
 
 ## What's New in Release X.Y
-### 1. Ability to change authentication protocols
-- explain here
--
+### 1. Using JSON Web Tokens for authentication
+The user can now switch between authentication protocols - JWTs and API Keys. All of the new features of this release are only available with the JWT protocol at the moment . The protocol can be configured in `bindaas.config.json` file. For more details please check [Configure Bindaas' Authentication Mechanism]()
+
 ### 2. Role based view of web console
 - explain here
 -

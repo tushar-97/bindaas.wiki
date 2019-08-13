@@ -3,16 +3,18 @@ With the release of Bindaas X.Y, we are introducing a new set of authentication/
 [Get Bindaas X.Y](https://github.com/sharmalab/bindaas/releases)
 
 ## What's New in Release X.Y
-### 1. Using JSON Web Tokens for authentication
-The user can now switch between authentication protocols - JWTs and API Keys. All of the new features of this release are only available with the JWT protocol at the moment . The protocol can be configured in `bindaas.config.json` file. For more details please check [Configure Bindaas' Authentication Mechanism]()
 
-### 2. Role based view of web console
-- explain here
--
-### 3. Using auth0 for authentication
+### 1. Using JSON Web Tokens for authentication
+The user can now switch between authentication protocols - JWTs and API Keys. All of the new features of this release are only available with the JWT protocol at the moment . The protocol can be configured in `bindaas.config.json` file. For more details please check [Configure Bindaas' Authentication Protocol](https://github.com/tushar-97/bindaas/wiki/Configure-Bindaas'-Authentication-Protocol)
+
+### 2. Using auth0 for authentication
 - separate page to explain how to configure auth0
 -
-### 4. Authorization check for Mongo queries
+
+### 3. Authorization check for Mongo queries
+- explain here
+-
+### 4. Role based view of web console
 - explain here
 -
 

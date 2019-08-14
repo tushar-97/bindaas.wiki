@@ -20,7 +20,7 @@ Any `bindaas.config.json` file from prior releases **WILL NOT BE COMPATIBLE with
   "instanceName": "bindaas"
 }
 ```
-If you are using JWTs please ensure that auth0 has been configured properly with Bindaas, the steps of which are outlined in [Configure Bindaas with auth0]().
+If you are using JWTs please ensure that auth0 has been configured properly with Bindaas, the steps of which are outlined in [Configure auth0 with Bindaas](https://github.com/tushar-97/bindaas/wiki/Configure-auth0-with-Bindaas).
 
 
 ## Using API Key as the authentication protocol 

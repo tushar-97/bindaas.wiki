@@ -1,12 +1,12 @@
 auth0 is an Authentication as a Service platform that can be configured to be used with Bindaas. It enables users to login via any of the supported identity providers (Google, GitHub etc) and removes the need to implement the different logic for each of these providers, server side. This also decouples the process of generating tokens from Bindaas. You could add the auth0 login to any service running on top of Bindaas and use the token generated after logging in to execute Bindaas endpoints. It also allows us to enable Role Based Access Control. The following are end to end steps to add sign in via Google. Other identity providers can be configured in a similar manner.
 
 ## Creating a new auth0 account
-1. Sign up on auth0 and create a new account. You will be prompted to setup a tenant domain. For example we have set the tenant as `bindaas-demo` below which gives us the domain as `bindaas-demo.auth0.com`.
+1. Sign up on [auth0](https://auth0.com/) and create a new account. You will be prompted to setup a tenant domain. For example we have set the tenant as `bindaas-demo` below which gives us the domain as `bindaas-demo.auth0.com`.
 // add picture
 
 ## Setting up Google Sign In
 
-1. Go to Google's [API Console](https://console.developers.google.com) and from the top left corner create a new project. After creating the project click on OAuth consent screen and specify an application name. In the authorized domains section add `auth0.com`. Other fields can be filled as per your preference.
+1. Go to Google's [API Console](https://console.developers.google.com) and from the top left corner create a new project. After creating the project click on OAuth consent screen and specify an application name. In the authorized domains section add `auth0.com`. Other fields (optional) can be filled as per your preference.
 //add picture
 2. Then select credentials from the left hand menu, click on New Credentials. Select `OAuth client ID` and application type as `Web Application`. Give an appropriate name.
 3. In the authorized java script origins section, add `http://<BINDAAS_DOMAIN>`. For example if you are running bindaas locally add `http://localhost:8080`
@@ -83,4 +83,4 @@ auth0.domain=bindaas-demo.auth0.com
 "authenticationProviderClass": "edu.emory.cci.bindaas.security.impl.OAuthProvider",
 "authenticationProtocol": "jwt",
 ```
-NOTE: A properties file is created with default values when Bindaas starts up. To use a different configuration, create a new file (overwrite if one exists) with the same name as above and add your own values.  
+NOTE: A properties file is created with default values when Bindaas starts up. To use a different configuration, create a new file (overwrite if one exists) with the same format as above and add your own values.  

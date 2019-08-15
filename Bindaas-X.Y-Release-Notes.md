@@ -5,12 +5,10 @@ With the release of Bindaas X.Y, we are introducing a new set of authentication/
 ## What's New in Release X.Y
 
 ### 1. Using JSON Web Tokens for authentication
-The user can now switch between authentication protocols - JWT and API Key. All of the new features in this release are only available with the JWT protocol at the moment . The protocol can be configured in `bindaas.config.json` file. For more details please check [Configure Bindaas' Authentication Protocol](https://github.com/tushar-97/bindaas/wiki/Configure-Bindaas'-Authentication-Protocol)
+The user can now switch between authentication protocols - JWT and API Key. All of the new features in this release are only available with the JWT protocol at the moment . For more details please check [Configure Bindaas' Authentication Protocol](https://github.com/tushar-97/bindaas/wiki/Configure-Bindaas'-Authentication-Protocol)
 
 ### 2. Using auth0 as an authentication provider
-- separate page to explain how to configure auth0 
-for details on how to co
-- https://github.com/tushar-97/bindaas/wiki/Configure-auth0-with-Bindaas
+Bindaas can now be configured to use an external authentication provider - auth0. To know more about its advantages and steps to configure the same please check [Configure auth0 with Bindaas](https://github.com/tushar-97/bindaas/wiki/Configure-auth0-with-Bindaas)
 
 ### 3. Authorization check for Mongo queries
 - explain here

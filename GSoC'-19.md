@@ -2,6 +2,14 @@
 
 For the past 12 weeks I have been working on adding a new authentication and authorization mechanism to Bindaas. Bindaas provides a common RESTful interface to various data sources like Apache Drill, MySQL and MongoDB. Earlier token generation and management was handled by Bindaas itself. We have decoupled this from Bindaas by using auth0. auth0 is an Authentication as a Service platform with support for multiple identity providers (like Google, Github).The user logins through one of these identity providers and auth0 returns an access token (in the form of a JWT). This entire process follows the Authorization Code Flow as described in RFC 6749. After getting the access token, the user can use it to call the Bindaas endpoints. Internally Bindaas verifies that the token is valid and has been issued by auth0. It also extracts the role from the token which is used for authorization check. Over the summer I added 3000+ new lines of code across 100+ files and we will soon be releasing Bindaas v4.0.0. Do go through the links in the useful links section for a detailed description of the project. 
 
+## Table of Contents
+1. [Steps to Build and Run](#steps-to-build-and-run)
+2. [Useful Links](#useful-links)
+3. [Commit History](#commit-history)
+4. [Future Work](#future-work)
+5. [Using Bindaas in Your Research](#using-bindaas-in-your-research)
+6. [Acknowledgements](#acknowledgements)
+
 
 ## Steps to Build and Run
 
@@ -79,7 +87,7 @@ For the past 12 weeks I have been working on adding a new authentication and aut
 ## Future Work
 Authorization is only available for Mongo provider at the time of writing. We plan to extend it to all the other providers as well. We further need to discuss real world use cases for authorization and update the logic accordingly.
 
-## Using Bindaas in your research
+## Using Bindaas in Your Research
 
 Please cite the below, if you use Bindaas in your research
 

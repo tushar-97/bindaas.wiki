@@ -5,14 +5,14 @@ Bindaas X.Y is a Bindaas major release. With this release we are introducing a n
 ## What's New in Release X.Y
 
 ### 1. Using JSON Web Tokens for authentication
-The user can now switch between authentication protocols - JWT and API Key. All of the new features in this release are only available with the JWT protocol at the moment . For more details please check [Configure Bindaas' Authentication Protocol](https://github.com/tushar-97/bindaas/wiki/Configure-Bindaas'-Authentication-Protocol)
+The user can now switch between authentication protocols - JWT and API Key. All of the new features in this release are only available when the protocol is set as JWT . This will allow the user to use auth0. For details please check [Configure Bindaas' Authentication Protocol](https://github.com/tushar-97/bindaas/wiki/Configure-Bindaas'-Authentication-Protocol)
 
 ### 2. Using auth0 as an authentication provider
-Bindaas can now be configured to use an external authentication provider - auth0. To know more about its advantages and steps to configure the same please check [Configure auth0 with Bindaas](https://github.com/tushar-97/bindaas/wiki/Configure-auth0-with-Bindaas)
+Bindaas can now be configured to use an external authentication provider - auth0. Bindaas no longer needs to generate/manage tokens. Access Tokens from auth0 can be used to call Bindaas endpoints. To know more about the advantages and steps to configure the same please check [Configure auth0 with Bindaas](https://github.com/tushar-97/bindaas/wiki/Configure-auth0-with-Bindaas)
 
 ### 3. Authorization check for Mongo queries
-- explain here
--
+The user can enable authorization to restrict access to their collections. Only users with specific roles will be allowed to call the mongo endpoints. This functionality is limited to the Mongo provider at the moment and will be extended soon. To configure the same please check [Enable Authorization for Mongo Provider](https://github.com/tushar-97/bindaas/wiki/Enable-Authorization-for-Mongo-Provider)
+
 ### 4. Role based view of web console
 - explain here
 -

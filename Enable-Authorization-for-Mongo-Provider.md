@@ -14,6 +14,6 @@ Additionally the collection which is being queried must have the `project` attri
 {"patientId" : "EH102", "name" : "Joe Shmoe", "project" : "sepsis-admin"}
 ```
 
-Authorization can be toggled from the data provider's configuration. As an example the user should enter `authorizationRules` as the `Authorization Rules Collection Name` when creating a new provider. An empty string will mean that authorization has not been enabled. Projects prior to Bindaas X.Y will have authorization disabled by default.  
+Authorization can be toggled from the data provider's configuration. As an example the user should enter `authorizationRules` as the `Authorization Rules Collection Name` when creating a new provider. An empty string will mean that authorization has not been enabled. Projects prior to Bindaas 4.0.0 will have authorization disabled by default.  
 
 ![mongo-authorization](https://user-images.githubusercontent.com/19520011/63184760-b9a7cf80-c075-11e9-9ca2-ec2c13dc6e75.png)

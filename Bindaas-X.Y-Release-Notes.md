@@ -14,9 +14,7 @@ Bindaas can now be configured to use an external authentication provider - auth0
 The user can enable authorization to restrict access to their collections. Only users with specific roles will be allowed to call the mongo endpoints. This functionality is limited to the Mongo provider at the moment and will be extended soon. To configure the same please check [Enable Authorization for Mongo Provider](https://github.com/tushar-97/bindaas/wiki/Enable-Authorization-for-Mongo-Provider)
 
 ### 4. Role based view of web console
-- explain here
--
+When using API Keys, it is assumed that only administrators can login to the web console. By using the JWT authentication protocol the web console will be rendered as the per the role of the logged in user. Therefore a non-admin user will only be to manage the access tokens related to his account, whereas a user with admin role will be able to manage all active access tokens.
 
 ### 5. Trusted App Client
-- explain here
--
+The `trusted-app-client.jar` file is now bundled with Bindaas. 

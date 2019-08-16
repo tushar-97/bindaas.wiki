@@ -1,8 +1,8 @@
-Bindaas X.Y is a Bindaas major release. With this release we are introducing a new set of authentication/authorization mechanisms for improved security and scalability. These features are built on top of a new authentication protocol - JSON Web Tokens (JWTs) as compared to the existing protocol of API Keys. These features are entirely backward compatible and can be turned off by changing the authentication protocol.
+Bindaas 4.0.0 is a Bindaas major release. With this release we are introducing a new set of authentication/authorization mechanisms for improved security and scalability. These features are built on top of a new authentication protocol - JSON Web Tokens (JWTs) as compared to the existing protocol of API Keys. These features are entirely backward compatible and can be turned off by changing the authentication protocol.
 
 [Access the Release: Binary and the source code archives](https://github.com/sharmalab/bindaas/releases)
 
-## What's New in Release X.Y
+## What's New in Release 4.0.0
 
 ### 1. Using JSON Web Tokens for authentication
 The user can now switch between authentication protocols - JWT and API Key. All of the new features in this release are only available when the protocol is set as JWT . This will allow the user to use auth0. For details please check [Configure Bindaas' Authentication Protocol](https://github.com/tushar-97/bindaas/wiki/Configure-Bindaas'-Authentication-Protocol)

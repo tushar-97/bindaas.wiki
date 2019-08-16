@@ -17,4 +17,4 @@ The user can enable authorization to restrict access to their collections. Only 
 When using API Keys, it is assumed that only administrators can login to the web console. By using the JWT authentication protocol the web console will be rendered as the per the role of the logged in user. Therefore a non-admin user will only be to manage the access tokens related to his account, whereas a user with admin role will be able to manage all active access tokens.
 
 ### 5. Trusted App Client
-The `trusted-app-client.jar` file is now bundled with Bindaas. A new (optional) argument for protocol has been added. For more details please check [Bindaas Trusted App Client](https://github.com/tushar-97/bindaas/wiki/Bindaas-Trusted-App-Client)
+The `trusted-app-client.jar` file is now bundled with Bindaas. A new (optional) argument for protocol has been added. For more details please check the wiki on [Bindaas Trusted App Client](https://github.com/tushar-97/bindaas/wiki/Bindaas-Trusted-App-Client)

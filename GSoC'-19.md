@@ -25,6 +25,7 @@ For the past 12 weeks I have been working on adding a new authentication and aut
 ## Useful Links
 - I have been maintaining a weekly blog post which keeps track of changes made during a particular week, reasoning for making those changes alongwith proper documentation. You can check it out at [Tushar's Blog Post: Everything GSoC!](https://tushar-97.github.io/2019-05-26-everything-gsoc/)
 - I have also written a descriptive wiki for all the new features that I have added and that will be a part of the next major release. It is recommended to go through the wiki if you want to try out the new features. You can have a look at [Bindaas v4.0.0 Release Notes](https://github.com/tushar-97/bindaas/wiki/Bindaas-4.0.0-Release-Notes)
+- The [repository](https://github.com/tushar-97/bindaas) and relevant [branch](https://github.com/tushar-97/bindaas/tree/add-jwt-token-new)!
 
 ## Commit History
 

@@ -1,6 +1,8 @@
 # Security Enhancements to Bindaas Data Integration Middleware
 
-For the past 12 weeks I have been working on adding a new authentication and authorization mechanism to Bindaas. Bindaas provides a common RESTful interface to various data sources like Apache Drill, MySQL and MongoDB. Earlier token generation and management was handled by Bindaas itself. We have decoupled this from Bindaas by using auth0. auth0 is an Authentication as a Service platform with support for multiple identity providers (like Google, Github).The user logins through one of these identity providers and auth0 returns an access token (in the form of a JWT). This entire process follows the Authorization Code Flow as described in RFC 6749. After getting the access token, the user can use it to call the Bindaas endpoints. Internally Bindaas verifies that the token is valid and has been issued by auth0. It also extracts the role from the token which is used for authorization check. Over the summer I added 3000+ new lines of code across 100+ files and we will soon be releasing Bindaas v4.0.0. Do go through the links in the useful links section for a detailed description of the project. 
+For the past 12 weeks I have been working on adding a new authentication and authorization mechanism to Bindaas. Bindaas provides a common RESTful interface to various data sources like Apache Drill, MySQL and MongoDB. Earlier token generation and management was handled by Bindaas itself. I have decoupled this from Bindaas by using auth0. auth0 is an Authentication as a Service platform with support for multiple identity providers (like Google, Github). The user logins through one of these identity providers and auth0 returns an access token (in the form of a JWT). After getting the access token, the user can use it to call the Bindaas endpoints. This has been implemented using Authorization Code Flow as described in RFC 6749. Internally Bindaas verifies that the token is valid and has been issued by auth0. It also extracts the role from the token which is used for authorization check. 
+
+I am proud to share that we will soon be releasing Bindaas v4.0.0 which will include all these features. Over the summer I added 3000+ new lines of code across 100+ files. All the work I did is well documented in the links provided in the useful links section. Do go through them for a detailed understanding of the project. 
 
 ## Table of Contents
 1. [Steps to Build and Run](#steps-to-build-and-run)
@@ -23,7 +25,7 @@ For the past 12 weeks I have been working on adding a new authentication and aut
 ```
 
 ## Useful Links
-- I have been maintaining a weekly blog post which keeps track of changes made during a particular week, reasoning for making those changes alongwith proper documentation. You can check it out at [Tushar's Blog Post: Everything GSoC!](https://tushar-97.github.io/2019-05-26-everything-gsoc/)
+- I have been maintaining a weekly blog post which keeps track of changes made during a particular week, reasoning for making those changes along with proper documentation. You can check it out at [Tushar's Blog Post: Everything GSoC!](https://tushar-97.github.io/2019-05-26-everything-gsoc/)
 - I have also written a descriptive wiki for all the new features that I have added and that will be a part of the next major release. It is recommended to go through the wiki if you want to try out the new features. You can have a look at [Bindaas v4.0.0 Release Notes](https://github.com/tushar-97/bindaas/wiki/Bindaas-4.0.0-Release-Notes)
 - The [repository](https://github.com/tushar-97/bindaas) and relevant [branch](https://github.com/tushar-97/bindaas/tree/add-jwt-token-new)!
 
@@ -96,4 +98,4 @@ Please cite the below, if you use Bindaas in your research
 RESTful Interfaces for Diverse Data Sources. Under Review
 
 ## Acknowledgements
-TO DO 
+The entire GSoC experience has been a very fulfilling one, in part due to my mentor [Pradeeban Kathiravelu](https://kkpradeeban.blogspot.com), who gave me the space to work on new ideas and just the right amount of guidance to see them through to fruition. I would also like to thank my mentor [Ashish Sharma](http://www.bmi.emory.edu/ashishsharma) and everyone else at Sharmalab, Emory University for all their help and support. We will continue to bring new features to Bindaas to help you with your big data needs!
